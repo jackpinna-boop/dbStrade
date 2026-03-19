@@ -1,7 +1,7 @@
-# dbIntIstituti
+# dbStrade
 Carica i due file CSV:
-- SCU_Istituti(ELE_ISTITUTI).csv
-- SCU_Istituti(ELE_CMPLSS).csv
+- STR02_Strade Provinciale(ELE_STRD_DWLD).csv - (elenco strade)
+- STR02_Strade Provinciale(STRD_CMPLSS).csv - (elenco interventi)
 
 Funzionalità:
 - Filtri per comune e tipo intervento
